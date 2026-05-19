@@ -1,0 +1,130 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="IS3of-ykbpnc4-H9haoS">
+    <mxGraphModel dx="853" dy="630" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="User" id="sAP02zwlfsTncZmDAMZ9-3">
+          <mxCell parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1">
+            <mxGeometry height="70" width="50" x="20" y="250" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Logout" id="sAP02zwlfsTncZmDAMZ9-4">
+          <mxCell parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1">
+            <mxGeometry height="60" width="110" x="180" y="457.75" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Register" id="sAP02zwlfsTncZmDAMZ9-5">
+          <mxCell parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1">
+            <mxGeometry height="60" width="110" x="180" y="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="Login / Sign in" vertex="1">
+          <mxGeometry height="50" width="180" x="145" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="capture biomatric data" vertex="1">
+          <mxGeometry height="50" width="180" x="145" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="view profile" vertex="1">
+          <mxGeometry height="50" width="180" x="145" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shadow=1;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="273" as="sourcePoint" />
+            <mxPoint x="180" y="153" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-14" edge="1" parent="1" source="sAP02zwlfsTncZmDAMZ9-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="280" as="sourcePoint" />
+            <mxPoint x="140" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="70" y="270" as="sourcePoint" />
+            <mxPoint x="150" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-16" edge="1" parent="1" source="sAP02zwlfsTncZmDAMZ9-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="330" />
+            </Array>
+            <mxPoint x="80" y="380" as="sourcePoint" />
+            <mxPoint x="170" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="270" as="sourcePoint" />
+            <mxPoint x="180" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-18" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="50" x="770" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="Manage user" vertex="1">
+          <mxGeometry height="50" width="180" x="540" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="Manage system setting" vertex="1">
+          <mxGeometry height="50" width="180" x="540" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="view logs and reports" vertex="1">
+          <mxGeometry height="50" width="180" x="540" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="280" />
+            </Array>
+            <mxPoint x="760" y="270" as="sourcePoint" />
+            <mxPoint x="720" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="770" y="280" as="sourcePoint" />
+            <mxPoint x="720" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" target="sAP02zwlfsTncZmDAMZ9-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="280" as="sourcePoint" />
+            <mxPoint x="740" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="verify identity" vertex="1">
+          <mxGeometry height="30" width="150" x="370" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" value="store /update biomatric&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="180" x="360" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-27" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=classic;startFill=1;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" target="sAP02zwlfsTncZmDAMZ9-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="445" y="320" as="sourcePoint" />
+            <mxPoint x="470" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-28" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.955;entryY=0.155;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classic;startFill=1;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" target="sAP02zwlfsTncZmDAMZ9-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="245" as="sourcePoint" />
+            <mxPoint x="460" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sAP02zwlfsTncZmDAMZ9-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;startArrow=none;startFill=0;endFill=1;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="500" />
+              <mxPoint x="460" y="500" />
+            </Array>
+            <mxPoint x="770" y="280" as="sourcePoint" />
+            <mxPoint x="460" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
